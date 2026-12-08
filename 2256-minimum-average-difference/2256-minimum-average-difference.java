@@ -23,3 +23,5 @@ class Solution {
         return minIndex;
     }
 }
+//Time- O(n)
+//Space- O(1)
