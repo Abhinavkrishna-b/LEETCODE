@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0018-4sum) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0018-4sum) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0055-jump-game) |
 | [0397-integer-replacement](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0397-integer-replacement) |
