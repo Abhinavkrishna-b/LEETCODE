@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0459-repeated-substring-pattern](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0459-repeated-substring-pattern) |
 | [0516-longest-palindromic-subsequence](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
+| [0686-repeated-string-match](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0686-repeated-string-match) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/1143-longest-common-subsequence) |
@@ -505,14 +506,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0686-repeated-string-match) |
 ## Z Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0459-repeated-substring-pattern) |
+| [0686-repeated-string-match](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0686-repeated-string-match) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -530,4 +534,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Abhinavkrishna-b/LEETCODE/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
